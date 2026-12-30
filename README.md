@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This project has moved to [alshlabs/binutils](https://github.com/alshlabs/binutils)**. This repository is no longer maintained and publishes no new releases.
+
 # Process Monitor
 
 A command line utility that spawns a process and produces a `csv` report on its resource usage.
